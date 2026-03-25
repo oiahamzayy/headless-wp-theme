@@ -1,0 +1,13 @@
+/*
+Theme Name:  Headless WP Theme
+Theme URI:   https://github.com/oiahamzayy/headless-wp-theme
+Author:      Hamza
+Author URI:  https://github.com/oiahamzayy
+Description: Production-ready headless WordPress theme. Disables the traditional frontend, configures CORS, exposes extended REST API fields, and integrates JWT authentication for decoupled Next.js / React frontends.
+Version:     1.0.0
+License:     GPL-2.0+
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: headless-wp
+Requires at least: 6.3
+Requires PHP: 8.0
+*/
